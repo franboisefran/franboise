@@ -61,6 +61,9 @@ I build production-grade web applications where **clean architecture** meets **b
 
 ### github stats 🍉
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=franboisefran&show_icons=true&bg_color=141414&title_color=FF85C1&icon_color=00A86B&text_color=F4EFE6&border_color=FF85C1&count_private=true" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=franboisefran&layout=compact&bg_color=141414&title_color=FF85C1&text_color=F4EFE6&border_color=00A86B" />
+  <img src="https://img.shields.io/badge/Style-Neobrutalism-FC5A68?style=for-the-badge&labelColor=00A86B" />
+  <img src="https://img.shields.io/badge/Loves-Cats-111111?style=for-the-badge&labelColor=FF85C1" />
+  <a href="https://franboisefran.github.io/thats_me_fran/html/index.html">
+    <img src="https://img.shields.io/badge/my_website_🥝-D81B60?style=for-the-badge&labelColor=00A86B" alt="My Website" />
+  </a>
 </div>

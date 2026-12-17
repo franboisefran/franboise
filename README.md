@@ -1,44 +1,66 @@
-# Hi, I'm Fran! 🍓 (aka @franboisefran)
+# Hi, I'm Fran! 🍓 (aka franzoca)
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Style-Neobrutalism-FF85C1?style=for-the-badge&logoColor=white&labelColor=00A86B" />
-  <img src="https://img.shields.io/badge/Loves-Cats-000000?style=for-the-badge&logo=github&logoColor=white" />
-</div>
-
-<br>
-
-<div align="center">
-  <a href="https://franstellar.github.io/thats_me_fran/html/index.html">
-    <img src="https://img.shields.io/badge/_my_website_🥝-D81B60?style=for-the-badge&logoColor=white&labelColor=00A86B" alt="me">
+  <img src="https://img.shields.io/badge/Style-Neobrutalism-FF85C1?style=for-the-badge&labelColor=00A86B" />
+  <img src="https://img.shields.io/badge/Loves-Cats-111111?style=for-the-badge&labelColor=FF85C1" />
+  <a href="https://franboisefran.github.io/thats_me_fran/html/index.html">
+    <img src="https://img.shields.io/badge/my_website_🥝-D81B60?style=for-the-badge&labelColor=00A86B" alt="My Website" />
   </a>
 </div>
 
 <br>
 
 ### about me 🍓
-Computer Science student @ **UNESC** | Web Dev 
+**Full-Stack Web Developer** · PHP / Laravel · React / TypeScript
 
-I'm a web developer who loves the intersection of **clean code** and **bold design**. Currently deep-diving into the Laravel ecosystem and perfecting my "scrapbook" aesthetic with millimetric precision.
+I build production-grade web applications where **clean architecture** meets **bold design**. Focused on the Laravel and React/TypeScript ecosystem — with a soft spot for neobrutalist interfaces, automated tests, and millimetric precision.
 
-- 🐈 owner of **Lord Darth Vader** (the best black cat)
-- 🪐 lover of **universe tematics** and collect mugs
+- 🐈‍⬛ owner of **Lord Darth Vader** (the best black cat)
+- 🪐 into **space & nebulae themes** and **collecting mugs**
 - 🎨 obsessed with **bubblegum pink + emerald green** palettes
 
 ---
 
-### my tech stack ☕
+### tech stack ☕
+
+**Backend**
 <div align="left">
+  <img src="https://img.shields.io/badge/PHP_8.3+-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logoColor=111111" />
+  <img src="https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&logo=livewire&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+</div>
+
+<br>
+
+**Frontend & Mobile**
+<div align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Expo-111111?style=for-the-badge&logo=expo&logoColor=white" />
+</div>
+
+<br>
+
+**Data, Infra & Quality**
+<div align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pest-FF85C1?style=for-the-badge&logoColor=111111" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </div>
 
 ---
 
 ### github stats 🍉
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=franstellar&show_icons=true&theme=neon&hide_border=false&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=franstellar&layout=compact&theme=neon&hide_border=false" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=franboisefran&show_icons=true&bg_color=141414&title_color=FF85C1&icon_color=00A86B&text_color=F4EFE6&border_color=FF85C1&count_private=true" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=franboisefran&layout=compact&bg_color=141414&title_color=FF85C1&text_color=F4EFE6&border_color=00A86B" />
 </div>

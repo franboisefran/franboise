@@ -1,4 +1,4 @@
-# Hi, I'm Fran! 🍓 (aka franzoca)
+# Hi, I'm Fran! 🍉 (aka franzoca)
 
 <div align="center">
   <img src="https://img.shields.io/badge/Style-Neobrutalism-FF85C1?style=for-the-badge&labelColor=00A86B" />
